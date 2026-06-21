@@ -1,0 +1,30 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Java
+*.class
+*.log
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Build
+build/
+bin/
+
+# Environment
+.env
+.env.local
